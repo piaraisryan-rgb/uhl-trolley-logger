@@ -1,29 +1,29 @@
 Date_UTC,Hospital,Region,Trolley Total,Ward Total,Total,Source_SHA256
-2026-12-02,St Vincent's University Hospital,Eastern,40,3,43,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Tallaght University Hospital,Eastern,35,6,41,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Mater Misericordiae University Hospital,Eastern,29,0,29,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Beaumont Hospital,Eastern,8,0,8,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Connolly Hospital, Blanchardstown",Eastern,19,0,19,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,St James’s Hospital,Eastern,14,2,16,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Naas General Hospital,Eastern,18,0,18,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Our Lady of Lourdes Hospital, Drogheda",Country,5,0,5,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Cavan General Hospital,Country,14,0,14,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Sligo University Hospital,Country,33,7,40,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Letterkenny University Hospital,Country,20,33,53,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Wexford General Hospital,Country,7,6,13,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Tipperary University Hospital,Country,13,10,23,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,University Hospital Limerick,Country,57,70,127,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Mid-Western Regional Hospital, Ennis",Country,0,4,4,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,University Hospital Galway,Country,27,12,39,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Mayo University Hospital,Country,6,15,21,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Portiuncula Hospital,Country,3,3,6,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Midland Regional Hospital, Portlaoise",Country,6,0,6,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Midland Regional Hospital, Mullingar",Country,13,1,14,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Cork University Hospital,Country,19,7,26,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Mercy University Hospital, Cork",Country,21,8,29,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,University Hospital Kerry,Country,9,0,9,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,University Hospital Waterford,Country,6,0,6,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"St Luke’s General Hospital, Kilkenny",Country,4,7,11,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"Our Lady's Children's Hospital, Crumlin",Paediatric,13,0,13,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,Temple Street Children’s University Hospital,Paediatric,8,0,8,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
-2026-12-02,"National Children's Hospital, Tallaght",Paediatric,2,0,2,a0d546caef2ebc8ea19b8b5e2d883d22d09eeb506a248e5254233496d0b66d63
+2026-12-02,St Vincent's University Hospital,Eastern,40,3,43,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Tallaght University Hospital,Eastern,35,6,41,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Mater Misericordiae University Hospital,Eastern,29,0,29,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Beaumont Hospital,Eastern,8,0,8,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Connolly Hospital, Blanchardstown",Eastern,19,0,19,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,St James’s Hospital,Eastern,14,2,16,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Naas General Hospital,Eastern,18,0,18,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Our Lady of Lourdes Hospital, Drogheda",Country,5,0,5,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Cavan General Hospital,Country,14,0,14,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Sligo University Hospital,Country,33,7,40,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Letterkenny University Hospital,Country,20,33,53,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Wexford General Hospital,Country,7,6,13,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Tipperary University Hospital,Country,13,10,23,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,University Hospital Limerick,Country,57,70,127,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Mid-Western Regional Hospital, Ennis",Country,0,4,4,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,University Hospital Galway,Country,27,12,39,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Mayo University Hospital,Country,6,15,21,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Portiuncula Hospital,Country,3,3,6,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Midland Regional Hospital, Portlaoise",Country,6,0,6,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Midland Regional Hospital, Mullingar",Country,13,1,14,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Cork University Hospital,Country,19,7,26,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Mercy University Hospital, Cork",Country,21,8,29,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,University Hospital Kerry,Country,9,0,9,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,University Hospital Waterford,Country,6,0,6,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"St Luke’s General Hospital, Kilkenny",Country,4,7,11,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"Our Lady's Children's Hospital, Crumlin",Paediatric,13,0,13,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,Temple Street Children’s University Hospital,Paediatric,8,0,8,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
+2026-12-02,"National Children's Hospital, Tallaght",Paediatric,2,0,2,839f688b469a33b02e7731485bf980bf3825ac55ca01ab54e45737528f9d41a9
