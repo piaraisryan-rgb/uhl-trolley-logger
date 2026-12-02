@@ -1,0 +1,28 @@
+name: Daily INMO UHL Trolley Watch Logger
+
+on:
+  schedule:
+    - cron: '30 11 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capture-trolley-watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install playwright pandas lxml beautifulsoup4
+          playwright install chromium --with-deps
+      - run: python scraper.py
+      - run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          git diff --staged --quiet || git commit -m "chore: log INMO $(date -u +'%Y-%m-%d')"
+          git push
