@@ -243,3 +243,32 @@ Date_UTC,Hospital,Region,Trolley Total,Ward Total,Total,Source_SHA256
 2026-12-14,"Our Lady's Children's Hospital, Crumlin",Paediatric,9,0,9,4b5b432e506d06607531b8e773ac9851f3b695df8f45ae220b6d4334e18ae53d
 2026-12-14,Temple Street Children’s University Hospital,Paediatric,12,0,12,4b5b432e506d06607531b8e773ac9851f3b695df8f45ae220b6d4334e18ae53d
 2026-12-14,"National Children's Hospital, Tallaght",Paediatric,1,0,1,4b5b432e506d06607531b8e773ac9851f3b695df8f45ae220b6d4334e18ae53d
+2026-12-15,St Vincent's University Hospital,Eastern,47,10,57,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Tallaght University Hospital,Eastern,38,11,49,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Mater Misericordiae University Hospital,Eastern,35,0,35,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Beaumont Hospital,Eastern,31,0,31,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Connolly Hospital, Blanchardstown",Eastern,4,0,4,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,St James’s Hospital,Eastern,25,0,25,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Naas General Hospital,Eastern,35,4,39,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Our Lady of Lourdes Hospital, Drogheda",Country,22,0,22,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Cavan General Hospital,Country,12,0,12,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Our Lady's Hospital, Navan",Country,7,0,7,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Sligo University Hospital,Country,25,16,41,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Letterkenny University Hospital,Country,2,26,28,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Wexford General Hospital,Country,1,5,6,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Tipperary University Hospital,Country,9,13,22,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,University Hospital Limerick,Country,54,58,112,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Mid-Western Regional Hospital, Ennis",Country,0,2,2,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,University Hospital Galway,Country,27,5,32,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Mayo University Hospital,Country,10,16,26,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Midland Regional Hospital, Portlaoise",Country,3,0,3,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Midland Regional Hospital, Mullingar",Country,5,0,5,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Cork University Hospital,Country,42,9,51,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Mercy University Hospital, Cork",Country,17,1,18,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,University Hospital Kerry,Country,3,0,3,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,University Hospital Waterford,Country,3,0,3,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"St Luke’s General Hospital, Kilkenny",Country,3,5,8,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Bantry General Hospital,Country,0,10,10,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"Our Lady's Children's Hospital, Crumlin",Paediatric,5,0,5,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,Temple Street Children’s University Hospital,Paediatric,9,0,9,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
+2026-12-15,"National Children's Hospital, Tallaght",Paediatric,4,0,4,fdca7cc8088d274c77b818b1941d822b0a3f018085ed592ad53f9bdb99233143
