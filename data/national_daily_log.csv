@@ -353,3 +353,33 @@ Date_UTC,Hospital,Region,Trolley Total,Ward Total,Total,Source_SHA256
 2026-12-18,"Our Lady's Children's Hospital, Crumlin",Paediatric,7,0,7,972b1414e763afdcce64f3323fc2754e913e8bde97ce847179912ca509a3c870
 2026-12-18,Temple Street Children’s University Hospital,Paediatric,6,0,6,972b1414e763afdcce64f3323fc2754e913e8bde97ce847179912ca509a3c870
 2026-12-18,"National Children's Hospital, Tallaght",Paediatric,5,0,5,972b1414e763afdcce64f3323fc2754e913e8bde97ce847179912ca509a3c870
+2026-12-21,St Vincent's University Hospital,Eastern,30,0,30,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Tallaght University Hospital,Eastern,4,0,4,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Mater Misericordiae University Hospital,Eastern,24,0,24,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Beaumont Hospital,Eastern,9,0,9,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Connolly Hospital, Blanchardstown",Eastern,6,0,6,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,St James’s Hospital,Eastern,24,0,24,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Naas General Hospital,Eastern,18,0,18,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Our Lady of Lourdes Hospital, Drogheda",Country,9,0,9,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Cavan General Hospital,Country,12,0,12,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Our Lady's Hospital, Navan",Country,1,0,1,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Sligo University Hospital,Country,18,16,34,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Letterkenny University Hospital,Country,13,24,37,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Wexford General Hospital,Country,10,10,20,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Tipperary University Hospital,Country,15,11,26,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,University Hospital Limerick,Country,13,23,36,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Mid-Western Regional Hospital, Ennis",Country,0,2,2,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,University Hospital Galway,Country,17,0,17,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Mayo University Hospital,Country,8,15,23,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Portiuncula Hospital,Country,3,0,3,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Midland Regional Hospital, Portlaoise",Country,4,0,4,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Midland Regional Hospital, Mullingar",Country,5,2,7,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Cork University Hospital,Country,20,0,20,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Mercy University Hospital, Cork",Country,15,5,20,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,University Hospital Kerry,Country,7,0,7,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"St Luke’s General Hospital, Kilkenny",Country,8,19,27,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Bantry General Hospital,Country,0,7,7,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"Our Lady's Children's Hospital, Crumlin",Paediatric,2,0,2,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Temple Street Children’s University Hospital,Paediatric,10,0,10,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,"National Children's Hospital, Tallaght",Paediatric,2,0,2,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
+2026-12-21,Paediatric figures for non paeds hospitals,Paediatric,1,0,1,17b9deb96fda08bd72b2d49aec18b91752f49679eb56462949a9efb064f79b77
